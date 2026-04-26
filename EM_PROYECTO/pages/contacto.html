@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous">
+<link rel="stylesheet" href="../src/css/estilos.css">
+<title>Ecomarket – Contáctanos</title>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar navbar-expand-lg nav-perso">
+    <div class="container h-100">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="../Index.html">
+        <img src="../src/img/isotipo.png" alt="logo" class="logo">
+        <span class="etiqueta-logo">Ecomarket</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#navMenu" aria-label="Menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-between" id="navMenu">
+        <ul class="navbar-nav mx-auto text-center gap-2">
+          <li class="nav-item"><a class="nav-link" href="../Index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Sobre nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="productos.html">Productos</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contacto.html">Contáctanos</a></li>
+        </ul>
+        <div class="carrito">
+          <a href="productos.html" class="btn btn-perso carrito-boton">
+            <i class="fa-solid fa-cart-arrow-down"></i>
+            <span id="contador-carrito">0</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== ENCABEZADO ===== -->
+  <section class="encabezado-contacto text-center">
+    <div class="container">
+      <h1>Contáctanos</h1>
+      <p>
+        ¿Tienes dudas sobre algún producto, quieres hacer un pedido especial
+        o simplemente deseas saludarnos? Estamos felices de escucharte.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== FORMULARIO ===== -->
+  <section class="contacto">
+    <div class="container">
+      <div class="row justify-content-center g-5 align-items-start">
+
+        <!-- Formulario -->
+        <div class="col-md-6 animacion">
+          <h3 class="mb-4" style="color:var(--color-vino);">Envíanos un mensaje</h3>
+          <form id="formulario-contacto" class="formulario-contacto">
+            <div class="mb-3">
+              <input type="text" id="nombre" class="form-control"
+                     placeholder="Tu nombre completo">
+            </div>
+            <div class="mb-3">
+              <input type="email" id="correo" class="form-control"
+                     placeholder="Tu correo electrónico">
+            </div>
+            <div class="mb-3">
+              <input type="text" id="asunto" class="form-control"
+                     placeholder="Asunto del mensaje">
+            </div>
+            <div class="mb-4">
+              <textarea id="mensaje" class="form-control" rows="5"
+                        placeholder="Escribe tu mensaje aquí..."></textarea>
+            </div>
+            <div class="text-center">
+              <button type="submit" class="btn btn-perso px-5">
+                Enviar mensaje <i class="fa-solid fa-paper-plane ms-2"></i>
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Info adicional -->
+        <div class="col-md-4 animacion delay-1">
+          <h3 class="mb-4" style="color:var(--color-vino);">También puedes encontrarnos aquí</h3>
+          <div class="d-flex align-items-start gap-3 mb-4">
+            <i class="fa-solid fa-map-location-dot fa-lg mt-1" style="color:var(--color-navbar);"></i>
+            <div>
+              <strong>Dirección</strong>
+              <p class="mb-0 text-muted">Av. Ecológica 123, Miraflores<br>Lima, Perú</p>
+            </div>
+          </div>
+          <div class="d-flex align-items-start gap-3 mb-4">
+            <i class="fa-solid fa-mobile-retro fa-lg mt-1" style="color:var(--color-navbar);"></i>
+            <div>
+              <strong>Teléfono / WhatsApp</strong>
+              <p class="mb-0 text-muted">941 812 786</p>
+            </div>
+          </div>
+          <div class="d-flex align-items-start gap-3 mb-4">
+            <i class="fa-regular fa-envelope-open fa-lg mt-1" style="color:var(--color-navbar);"></i>
+            <div>
+              <strong>Correo electrónico</strong>
+              <p class="mb-0 text-muted">chevaye@gmail.com</p>
+            </div>
+          </div>
+          <div class="d-flex align-items-start gap-3">
+            <i class="fa-regular fa-clock fa-lg mt-1" style="color:var(--color-navbar);"></i>
+            <div>
+              <strong>Horario de atención</strong>
+              <p class="mb-0 text-muted">Lunes a Viernes: 9:00 am – 6:00 pm<br>Sábados: 9:00 am – 1:00 pm</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INFO ÍCONOS ===== -->
+  <section class="info-contacto">
+    <div class="container text-center">
+      <div class="row g-4">
+        <div class="col-md-4 animacion">
+          <i class="fa-solid fa-map-location-dot"></i>
+          <h6 class="fw-bold mt-2" style="color:var(--color-vino);">Encuéntranos</h6>
+          <p class="text-muted mb-0">Lima, Perú</p>
+        </div>
+        <div class="col-md-4 animacion delay-1">
+          <i class="fa-solid fa-mobile-retro"></i>
+          <h6 class="fw-bold mt-2" style="color:var(--color-vino);">Llámanos</h6>
+          <p class="text-muted mb-0">941 812 786</p>
+        </div>
+        <div class="col-md-4 animacion delay-2">
+          <i class="fa-regular fa-envelope-open"></i>
+          <h6 class="fw-bold mt-2" style="color:var(--color-vino);">Escríbenos</h6>
+          <p class="text-muted mb-0">chevaye@gmail.com</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer py-5">
+    <div class="container">
+      <div class="row text-center text-md-start">
+        <div class="col-md-4 mb-4">
+          <h5>Ecomarket</h5>
+          <p class="mensaje">Somos una tienda comprometida con el bienestar de las personas y el planeta. Cada producto es seleccionado con cuidado y amor por la naturaleza.</p>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h5>Enlaces</h5>
+          <ul class="lista-enlaces">
+            <li><a href="../Index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Sobre nosotros</a></li>
+            <li><a href="productos.html">Catálogo</a></li>
+            <li><a href="contacto.html">Contáctanos</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h5>Síguenos</h5>
+          <div class="redes">
+            <a href="#"><i class="fa-brands fa-square-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-square-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-square-x-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="text-center mt-4">
+          <p style="color:rgba(255,255,255,0.6); font-size:0.85rem;">
+            &copy; 2026 Ecomarket – Todos los derechos reservados.
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../src/js/script.js"></script>
+  <script src="https://kit.fontawesome.com/8d9bfd8681.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+</html>

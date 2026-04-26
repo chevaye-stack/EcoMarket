@@ -1,0 +1,561 @@
+@import url('https://fonts.googleapis.com/css2?family=Sour+Gummy:ital,wght@0,100..900;1,100..900&family=Nunito:wght@400;600;700;800&display=swap');
+
+/* ============================================================
+   VARIABLES GLOBALES
+   ============================================================ */
+:root {
+	--color-blanco:       #fff;
+	--color-navbar:       #84A538;
+	--color-vino:         #744622;
+	--color-fondo:        #DAD9CA;
+	--color-fondo-test:   #E5F051;
+	--color-navbar-activo:#724622;
+	--color-dorado:       #DAAD5C;
+	--color-plomo:        #84A538;
+	--color-sombra:       rgba(116, 70, 34, 0.18);
+	--radio-card:         16px;
+	--transicion:         0.35s ease;
+}
+
+/* ============================================================
+   BASE
+   ============================================================ */
+* { box-sizing: border-box; }
+
+body {
+	margin: 0;
+	padding: 0;
+	font-family: 'Nunito', sans-serif;
+}
+
+/* ============================================================
+   TIPOGRAFÍA — h1 con Cambridge Round Semibold
+   ============================================================ */
+h1 {
+	font-family: 'Cambridge Round Semibold', 'Sour Gummy', 'Nunito', cursive;
+	font-weight: 600;
+}
+
+h2, h3, h4, h5 {
+	font-family: 'Nunito', sans-serif;
+	font-weight: 700;
+}
+
+/* ============================================================
+   NAVBAR
+   ============================================================ */
+.nav-perso {
+	background-color: var(--color-navbar);
+	font-size: 1.1rem;
+	box-shadow: 0 2px 12px rgba(0,0,0,0.12);
+}
+
+.logo {
+	width: 90px;
+}
+
+.etiqueta-logo {
+	color: var(--color-blanco);
+	font-size: 1.5rem;
+	font-family: 'Cambridge Round Semibold', 'Sour Gummy', cursive;
+	font-weight: 600;
+	letter-spacing: 0.5px;
+}
+
+.nav-link {
+	color: var(--color-blanco) !important;
+	font-weight: 600;
+	position: relative;
+	padding-bottom: 4px !important;
+	transition: color var(--transicion);
+}
+
+/* Subrayado animado en hover del nav */
+.nav-link::after {
+	content: '';
+	position: absolute;
+	bottom: 0; left: 50%;
+	width: 0; height: 2px;
+	background: var(--color-dorado);
+	transition: width var(--transicion), left var(--transicion);
+	border-radius: 2px;
+}
+.nav-link:hover::after,
+.nav-link.active::after {
+	width: 100%;
+	left: 0;
+}
+
+.carrito-boton {
+	font-size: 1.3rem;
+	color: var(--color-vino);
+	background-color: var(--color-blanco);
+	border-radius: 50px;
+	padding: 4px 14px;
+	font-weight: 700;
+	transition: background-color var(--transicion), color var(--transicion), box-shadow var(--transicion);
+}
+.carrito-boton:hover {
+	background-color: var(--color-dorado);
+	color: var(--color-blanco);
+	box-shadow: 0 0 0 4px rgba(218,173,92,0.35);
+}
+
+#contador-carrito {
+	font-size: 1.1rem;
+	padding: 2px 8px;
+	background-color: var(--color-vino);
+	color: var(--color-blanco);
+	border-radius: 12px;
+	margin-left: 4px;
+	font-weight: 800;
+}
+
+/* ============================================================
+   HERO — inicio (imagen izquierda / texto derecha)
+   ============================================================ */
+.hero {
+	min-height: 100vh;
+	background-color: var(--color-fondo);
+	display: flex;
+	align-items: center;
+	overflow: hidden;
+}
+
+.hero-imagen-col {
+	padding: 0;
+	position: relative;
+}
+
+.hero-imagen-col img {
+	width: 100%;
+	height: 100vh;
+	object-fit: cover;
+	object-position: center;
+	display: block;
+	border-radius: 0 30px 30px 0;
+	box-shadow: 8px 0 40px rgba(116, 70, 34, 0.15);
+}
+
+.hero-contenido {
+	padding: 3rem 3rem 3rem 2.5rem;
+}
+
+.hero-contenido h1 {
+	font-size: clamp(2.2rem, 4vw, 3.5rem);
+	color: var(--color-vino);
+	line-height: 1.15;
+	margin-bottom: 1rem;
+}
+
+.hero-contenido p {
+	font-size: 1.15rem;
+	color: #555;
+	margin-bottom: 2rem;
+	max-width: 420px;
+	line-height: 1.7;
+}
+
+.hero-badges {
+	display: flex;
+	gap: 10px;
+	flex-wrap: wrap;
+	margin-bottom: 2rem;
+}
+
+.badge-eco {
+	background: rgba(132,165,56,0.15);
+	color: var(--color-navbar);
+	border: 1.5px solid var(--color-navbar);
+	border-radius: 50px;
+	padding: 5px 14px;
+	font-size: 0.85rem;
+	font-weight: 700;
+	letter-spacing: 0.3px;
+}
+
+/* ============================================================
+   BOTÓN PRINCIPAL
+   ============================================================ */
+.btn-perso {
+	background-color: var(--color-plomo);
+	color: var(--color-blanco);
+	padding: 10px 24px;
+	border: none;
+	border-radius: 35px;
+	font-weight: 700;
+	font-size: 0.95rem;
+	transition: background-color var(--transicion), box-shadow var(--transicion), color var(--transicion);
+}
+
+.btn-perso:hover {
+	background-color: var(--color-vino);
+	color: var(--color-blanco);
+	box-shadow: 0 6px 20px rgba(116, 70, 34, 0.35);
+}
+
+.btn-perso.activo {
+	background-color: #c0392b;
+	color: var(--color-blanco);
+}
+
+.btn-secundario {
+	background-color: transparent;
+	color: var(--color-vino);
+	padding: 10px 24px;
+	border: 2px solid var(--color-vino);
+	border-radius: 35px;
+	font-weight: 700;
+	font-size: 0.95rem;
+	transition: background-color var(--transicion), color var(--transicion), box-shadow var(--transicion);
+}
+.btn-secundario:hover {
+	background-color: var(--color-vino);
+	color: var(--color-blanco);
+	box-shadow: 0 6px 20px rgba(116, 70, 34, 0.25);
+}
+
+/* ============================================================
+   SECCIÓN VALORES INICIO
+   ============================================================ */
+.valores-home {
+	background-color: var(--color-blanco);
+	padding: 4rem 0;
+}
+
+.valor-item {
+	text-align: center;
+	padding: 2rem 1.5rem;
+	border-radius: var(--radio-card);
+	transition: box-shadow var(--transicion), background-color var(--transicion);
+}
+.valor-item:hover {
+	background-color: var(--color-fondo);
+	box-shadow: 0 6px 24px var(--color-sombra);
+}
+
+.valor-item i {
+	font-size: 2.5rem;
+	color: var(--color-navbar);
+	margin-bottom: 1rem;
+	display: block;
+	transition: color var(--transicion), filter var(--transicion);
+}
+.valor-item:hover i {
+	color: var(--color-vino);
+	filter: drop-shadow(0 2px 6px rgba(116,70,34,0.3));
+}
+
+/* ============================================================
+   PRODUCTOS DESTACADOS EN INICIO
+   ============================================================ */
+.productos-inicio {
+	background-color: var(--color-fondo);
+	padding: 4rem 0;
+}
+
+.productos-inicio h2 {
+	color: var(--color-vino);
+	font-size: 2rem;
+	margin-bottom: 0.5rem;
+}
+
+/* ============================================================
+   CATÁLOGO — CARDS
+   ============================================================ */
+.productos {
+	background-color: var(--color-fondo);
+	padding: 3rem 0;
+}
+
+.catalogo-card {
+	background-color: #FDFBF6;
+	border: none;
+	border-radius: var(--radio-card);
+	overflow: hidden;
+	/* EFECTO: sombra suave base */
+	box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+	/* CAMBIO: en lugar de transform, usamos transición de sombra + brillo */
+	transition: box-shadow var(--transicion), filter var(--transicion);
+}
+
+.catalogo-card:hover {
+	/* EFECTO NUEVO: sombra verde intensa + brillo suave */
+	box-shadow: 0 12px 36px rgba(132,165,56,0.35), 0 2px 8px rgba(0,0,0,0.08);
+	filter: brightness(1.03);
+}
+
+/* Imagen: llena la parte superior de la card */
+.catalogo-card .card-img-top {
+	width:  100%;
+	height: 230px;
+	object-fit: cover;
+	object-position: center;
+	display: block;
+	border-radius: 0; /* la card ya tiene overflow:hidden */
+}
+
+.catalogo-card .card-body {
+	padding: 1.2rem 1.2rem 1.4rem;
+	background-color: #FDFBF6;
+}
+
+.catalogo-card .card-title {
+	font-size: 1rem;
+	font-weight: 800;
+	color: var(--color-vino);
+	margin-bottom: 0.3rem;
+}
+
+.catalogo-card .card-text {
+	font-size: 0.88rem;
+	color: #666;
+	margin-bottom: 0.6rem;
+	line-height: 1.5;
+}
+
+.precio-producto {
+	font-size: 1.1rem;
+	font-weight: 800;
+	color: var(--color-navbar);
+	margin-bottom: 0.8rem;
+}
+
+/* Contador de cantidad en card */
+.oculto { display: none; }
+
+.contador-cantidad {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 12px;
+	margin-bottom: 8px;
+}
+
+.contador-cantidad button {
+	width: 32px; height: 32px;
+	border-radius: 50%;
+	border: 2px solid var(--color-navbar);
+	background: transparent;
+	color: var(--color-navbar);
+	font-size: 1.1rem;
+	font-weight: 700;
+	cursor: pointer;
+	transition: background-color var(--transicion), color var(--transicion);
+}
+.contador-cantidad button:hover {
+	background-color: var(--color-navbar);
+	color: var(--color-blanco);
+}
+
+.contador-cantidad .cantidad {
+	font-size: 1rem;
+	font-weight: 800;
+	color: var(--color-vino);
+	min-width: 24px;
+	text-align: center;
+}
+
+/* ============================================================
+   ENCABEZADOS DE SECCIÓN (nosotros, contacto, productos)
+   ============================================================ */
+.encabezado-nosotros,
+.encabezado-contacto,
+.encabezado-productos {
+	background: linear-gradient(135deg, var(--color-fondo) 60%, #c9d9a0 100%);
+	font-size: 1.15rem;
+	padding: 4rem 0 3rem;
+	position: relative;
+	overflow: hidden;
+}
+
+.encabezado-nosotros::before,
+.encabezado-contacto::before,
+.encabezado-productos::before {
+	content: '';
+	position: absolute;
+	top: -40px; right: -40px;
+	width: 220px; height: 220px;
+	border-radius: 50%;
+	background: rgba(132,165,56,0.12);
+}
+
+.encabezado-nosotros h1,
+.encabezado-contacto h1,
+.encabezado-productos h1 {
+	color: var(--color-vino);
+}
+
+.encabezado-nosotros p,
+.encabezado-contacto p,
+.encabezado-productos p {
+	color: #555;
+	max-width: 600px;
+	margin: 0 auto;
+}
+
+/* ============================================================
+   NOSOTROS
+   ============================================================ */
+.nosotros {
+	background-color: var(--color-blanco);
+	padding: 4rem 0;
+}
+
+.nosotros h2 {
+	color: var(--color-vino);
+}
+
+.img-nosotros {
+	max-height: 440px;
+	border-radius: 24px;
+	box-shadow: 0 8px 32px var(--color-sombra);
+	transition: box-shadow var(--transicion), filter var(--transicion);
+}
+.img-nosotros:hover {
+	box-shadow: 0 16px 48px rgba(132,165,56,0.3);
+	filter: brightness(1.04);
+}
+
+.mision-vision {
+	background-color: var(--color-fondo);
+	padding: 4rem 0;
+}
+
+.mision-vision h3 {
+	color: var(--color-vino);
+}
+
+.valores {
+	background-color: var(--color-blanco);
+	padding: 4rem 0;
+}
+
+.valores h2 {
+	color: var(--color-vino);
+}
+
+.valores i {
+	font-size: 2.8rem;
+	color: var(--color-vino);
+	display: block;
+	margin-bottom: 0.7rem;
+	transition: color var(--transicion), filter var(--transicion);
+}
+.valores .col-md-4:hover i {
+	color: var(--color-navbar);
+	filter: drop-shadow(0 2px 8px rgba(132,165,56,0.4));
+}
+
+/* ============================================================
+   CONTACTO
+   ============================================================ */
+.contacto {
+	background-color: var(--color-blanco);
+	padding: 4rem 0;
+}
+
+.formulario-contacto input,
+.formulario-contacto textarea {
+	background-color: var(--color-fondo);
+	border: 1.5px solid transparent;
+	border-radius: 10px;
+	padding: 12px 16px;
+	font-family: 'Nunito', sans-serif;
+	transition: border-color var(--transicion), box-shadow var(--transicion);
+}
+.formulario-contacto input:focus,
+.formulario-contacto textarea:focus {
+	border-color: var(--color-navbar);
+	box-shadow: 0 0 0 3px rgba(132,165,56,0.2);
+	outline: none;
+	background-color: #f5faec;
+}
+
+.info-contacto {
+	background-color: var(--color-fondo);
+	padding: 3rem 0;
+}
+
+.info-contacto i {
+	font-size: 2.2rem;
+	color: var(--color-vino);
+	display: block;
+	margin-bottom: 0.5rem;
+	transition: color var(--transicion);
+}
+.info-contacto .col-md-4:hover i {
+	color: var(--color-navbar);
+}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+.footer {
+	background-color: var(--color-vino);
+	color: var(--color-blanco);
+}
+
+.footer h5 {
+	margin-bottom: 18px;
+	font-size: 1.05rem;
+	letter-spacing: 0.5px;
+	text-transform: uppercase;
+}
+
+.mensaje {
+	max-width: 340px;
+	line-height: 1.6;
+	color: rgba(255,255,255,0.85);
+	font-size: 0.92rem;
+}
+
+.lista-enlaces {
+	list-style: none;
+	padding: 0;
+}
+
+.lista-enlaces li { margin-bottom: 8px; }
+
+.lista-enlaces a {
+	color: rgba(255,255,255,0.85);
+	text-decoration: none;
+	font-size: 0.95rem;
+	transition: color var(--transicion), padding-left var(--transicion);
+}
+.lista-enlaces a:hover {
+	color: var(--color-dorado);
+	padding-left: 6px;
+}
+
+.redes a {
+	color: rgba(255,255,255,0.85);
+	font-size: 1.6rem;
+	margin-right: 14px;
+	transition: color var(--transicion), filter var(--transicion);
+}
+.redes a:hover {
+	color: var(--color-dorado);
+	filter: drop-shadow(0 2px 6px rgba(218,173,92,0.5));
+}
+
+/* ============================================================
+   ANIMACIÓN DE SCROLL — efecto: blur + scale (reemplaza translateY)
+   ============================================================ */
+.animacion {
+	opacity: 0;
+	filter: blur(5px);
+	transform: scale(0.97);
+	transition: opacity 0.65s ease, filter 0.65s ease, transform 0.65s ease;
+}
+
+.animacion.activo {
+	opacity: 1;
+	filter: blur(0px);
+	transform: scale(1);
+}
+
+/* Variante con delay para stagger */
+.animacion.delay-1 { transition-delay: 0.1s; }
+.animacion.delay-2 { transition-delay: 0.2s; }
+.animacion.delay-3 { transition-delay: 0.3s; }

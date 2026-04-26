@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous">
+<link rel="stylesheet" href="src/css/estilos.css">
+<title>Ecomarket – Productos Naturales y Ecológicos</title>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar navbar-expand-lg nav-perso">
+    <div class="container h-100">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="Index.html">
+        <img src="src/img/isotipo.png" alt="logo" class="logo">
+        <span class="etiqueta-logo">Ecomarket</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#navMenu" aria-label="Menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-between" id="navMenu">
+        <ul class="navbar-nav mx-auto text-center gap-2">
+          <li class="nav-item"><a class="nav-link active" href="Index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="pages/nosotros.html">Sobre nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="pages/productos.html">Productos</a></li>
+          <li class="nav-item"><a class="nav-link" href="pages/contacto.html">Contáctanos</a></li>
+        </ul>
+        <div class="carrito">
+          <a href="pages/productos.html" class="btn btn-perso carrito-boton">
+            <i class="fa-solid fa-cart-arrow-down"></i>
+            <span id="contador-carrito">0</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO — imagen izquierda, contenido derecha ===== -->
+  <section class="hero">
+    <div class="container-fluid px-0 h-100">
+      <div class="row g-0 align-items-center h-100">
+
+        <!-- Columna imagen (izquierda, más grande) -->
+        <div class="col-lg-7 hero-imagen-col">
+          <img src="src/img/foto-inicio.png" alt="Productos ecológicos Ecomarket">
+        </div>
+
+        <!-- Columna contenido (derecha) -->
+        <div class="col-lg-5 hero-contenido">
+          <div class="hero-badges animacion">
+            <span class="badge-eco">🌿 100% Natural</span>
+            <span class="badge-eco">♻️ Ecológico</span>
+            <span class="badge-eco">🤝 Comercio justo</span>
+          </div>
+          <h1 class="animacion delay-1">
+            Vive en armonía<br>con la naturaleza
+          </h1>
+          <p class="animacion delay-2">
+            Descubre nuestra selección de productos orgánicos, artesanales y
+            sostenibles. Cuidamos tu bienestar y el del planeta con cada
+            elección que ponemos en tus manos.
+          </p>
+          <div class="d-flex gap-3 flex-wrap animacion delay-3">
+            <a href="pages/productos.html" class="btn btn-perso">
+              Ver catálogo <i class="fa-solid fa-arrow-right ms-1"></i>
+            </a>
+            <a href="pages/nosotros.html" class="btn btn-secundario">
+              Nuestra historia
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== VALORES ===== -->
+  <section class="valores-home">
+    <div class="container">
+      <div class="text-center mb-5 animacion">
+        <h2 style="color: var(--color-vino);">¿Por qué elegirnos?</h2>
+        <p class="text-muted mx-auto" style="max-width:520px;">
+          Cada producto que ofrecemos cumple con estándares de calidad,
+          sostenibilidad y respeto por el medio ambiente.
+        </p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4 animacion delay-1">
+          <div class="valor-item">
+            <i class="fa-solid fa-seedling"></i>
+            <h5>Orgánico certificado</h5>
+            <p class="text-muted">Todos nuestros alimentos y cosméticos provienen de cultivos sin pesticidas ni químicos artificiales.</p>
+          </div>
+        </div>
+        <div class="col-md-4 animacion delay-2">
+          <div class="valor-item">
+            <i class="fa-solid fa-hand-holding-heart"></i>
+            <h5>Producción artesanal</h5>
+            <p class="text-muted">Apoyamos a pequeños productores locales que elaboran sus productos con técnicas tradicionales y amor.</p>
+          </div>
+        </div>
+        <div class="col-md-4 animacion delay-3">
+          <div class="valor-item">
+            <i class="fa-brands fa-envira"></i>
+            <h5>Empaques sostenibles</h5>
+            <p class="text-muted">Usamos envases reciclados, biodegradables y reutilizables para minimizar nuestra huella ambiental.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCTOS DESTACADOS ===== -->
+  <section class="productos-inicio">
+    <div class="container">
+      <div class="text-center mb-5 animacion">
+        <h2>Productos destacados</h2>
+        <p class="text-muted">Una muestra de lo mejor de nuestra tienda.</p>
+      </div>
+      <div class="row g-4">
+
+        <div class="col-md-4 animacion delay-1">
+          <div class="card catalogo-card h-100">
+            <img src="src/img/miel-cruda-dorada.png" class="card-img-top" alt="Miel cruda dorada">
+            <div class="card-body text-center">
+              <h5 class="card-title">Miel Cruda Dorada</h5>
+              <p class="card-text">Natural y orgánica, directamente del panal. Sin procesar ni calentar.</p>
+              <p class="precio-producto">S/. 35.00</p>
+              <a href="pages/productos.html" class="btn btn-perso">Ver más</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 animacion delay-2">
+          <div class="card catalogo-card h-100">
+            <img src="src/img/aceite-de-oliva.png" class="card-img-top" alt="Aceite de oliva virgen extra">
+            <div class="card-body text-center">
+              <h5 class="card-title">Aceite de Oliva Virgen Extra</h5>
+              <p class="card-text">Prensado en frío, orgánico y artesanal. Origen Jaén, España.</p>
+              <p class="precio-producto">S/. 55.00</p>
+              <a href="pages/productos.html" class="btn btn-perso">Ver más</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 animacion delay-3">
+          <div class="card catalogo-card h-100">
+            <img src="src/img/crema-facial.png" class="card-img-top" alt="Crema facial natural">
+            <div class="card-body text-center">
+              <h5 class="card-title">Crema Facial Natural</h5>
+              <p class="card-text">Hidratante con aloe vera y aceites esenciales, en envase de bambú sostenible.</p>
+              <p class="precio-producto">S/. 48.00</p>
+              <a href="pages/productos.html" class="btn btn-perso">Ver más</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="text-center mt-5 animacion">
+        <a href="pages/productos.html" class="btn btn-perso btn-lg px-5">
+          Ver todos los productos <i class="fa-solid fa-arrow-right ms-1"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BANNER CTA ===== -->
+  <section class="py-5" style="background-color: var(--color-navbar);">
+    <div class="container text-center py-3 animacion">
+      <h2 style="color:#fff; font-size:1.8rem; margin-bottom:1rem;">
+        ¿Tienes alguna pregunta?
+      </h2>
+      <p style="color:rgba(255,255,255,0.9); max-width:500px; margin:0 auto 1.5rem;">
+        Estamos aquí para ayudarte a elegir el producto perfecto para ti y tu familia.
+      </p>
+      <a href="pages/contacto.html" class="btn" style="background:#fff; color:var(--color-vino); border-radius:35px; padding:10px 30px; font-weight:700;">
+        Escríbenos <i class="fa-regular fa-envelope ms-1"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer py-5">
+    <div class="container">
+      <div class="row text-center text-md-start">
+        <div class="col-md-4 mb-4">
+          <h5>Ecomarket</h5>
+          <p class="mensaje">Somos una tienda comprometida con el bienestar de las personas y el planeta. Cada producto que encontrarás aquí es seleccionado con cuidado y amor por la naturaleza.</p>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h5>Enlaces</h5>
+          <ul class="lista-enlaces">
+            <li><a href="Index.html">Inicio</a></li>
+            <li><a href="pages/nosotros.html">Sobre nosotros</a></li>
+            <li><a href="pages/productos.html">Catálogo</a></li>
+            <li><a href="pages/contacto.html">Contáctanos</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h5>Síguenos</h5>
+          <div class="redes">
+            <a href="#"><i class="fa-brands fa-square-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-square-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-square-x-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+          <p class="mt-3" style="color:rgba(255,255,255,0.75); font-size:0.9rem;">
+            <i class="fa-solid fa-mobile-retro"></i> 941 812 786<br>
+            <i class="fa-regular fa-envelope"></i> chevaye@gmail.com<br>
+            <i class="fa-solid fa-map-location-dot"></i> Lima, Perú
+          </p>
+        </div>
+        <div class="text-center mt-4">
+          <p style="color:rgba(255,255,255,0.6); font-size:0.85rem;">
+            &copy; 2026 Ecomarket – Todos los derechos reservados.
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="src/js/script.js"></script>
+  <script src="https://kit.fontawesome.com/8d9bfd8681.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+</html>
